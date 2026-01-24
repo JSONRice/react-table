@@ -55,7 +55,7 @@
     "enzyme-adapter-react-16": "^1.15.2",
     "hast-util-to-string": "^1.0.4",
     "jest": "~24.9.0",
-    "lodash": "^4.17.19",
+    "lodash": "^4.17.23",
     "lodash.flatten": "^4.4.0",
     "prettier": "^2.0.5",
     "prop-types": "^15.7.2",
